@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Loteka RD | Servicios de Lotería</title>
+
+<meta name="description" content="Página informativa sobre el establecimiento Loteka en República Dominicana.">
+
+<style>
+
+:root{
+--principal:#0d6efd;
+--secundario:#ffc107;
+--fondo:#f4f6f9;
+--texto:#333;
+--radius:12px;
+--sombra:0 4px 15px rgba(0,0,0,0.12);
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:var(--fondo);
+color:var(--texto);
+line-height:1.6;
+}
+
+a{
+text-decoration:none;
+color:var(--principal);
+}
+
+.skip-link{
+position:absolute;
+top:-40px;
+left:0;
+background:black;
+color:white;
+padding:8px;
+}
+
+.skip-link:focus{
+top:0;
+}
+
+header{
+background:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:var(--sombra);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+animation:logo 1s ease;
+}
+
+.logo img{
+height:55px;
+}
+
+nav a{
+margin:0 10px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#0d6efd,#0a58ca);
+color:white;
+text-align:center;
+padding:70px 10%;
+}
+
+section{
+padding:60px 10%;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+gap:20px;
+}
+
+.catalogo{
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.card{
+background:white;
+border-radius:var(--radius);
+box-shadow:var(--sombra);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+}
+
+.galeria{
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+.galeria img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:var(--radius);
+box-shadow:var(--sombra);
+transition:0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+.sobre{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+align-items:center;
+}
+
+.sobre img{
+width:200px;
+border-radius:50%;
+box-shadow:var(--sombra);
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:500px;
+}
+
+input,textarea{
+padding:10px;
+border-radius:var(--radius);
+border:1px solid #ccc;
+}
+
+button{
+background:var(--principal);
+color:white;
+border:none;
+padding:12px;
+border-radius:var(--radius);
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#084298;
+}
+
+.redes a{
+margin-right:12px;
+font-weight:bold;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:var(--radius);
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.contador{
+font-size:28px;
+margin-top:15px;
+font-weight:bold;
+}
+
+@keyframes logo{
+0%{opacity:0;transform:translateY(-20px);}
+100%{opacity:1;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header>
+
+<div class="logo">
+
+<img src="https://drive.google.com/thumbnail?id=1x2wnSSyGYnybo9Fff0Ri3FGef74NGaLZ&sz=w1000" alt="Logo Loteka">
+
+<h2>Loteka RD</h2>
+
+</div>
+
+<nav>
+
+<a href="#sobre">Negocio</a>
+<a href="#galeria">Galería</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<main id="contenido">
+
+<section class="hero">
+
+<h1>Loteka</h1>
+
+<p>Establecimiento dedicado a la venta de números de lotería y juegos de azar en República Dominicana.</p>
+
+<div class="contador">
+Clientes felices este mes: <span id="contador">0</span>+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2>Sobre el negocio</h2>
+
+<p>
+Loteka es un establecimiento que ofrece diversos juegos de lotería y sorteos para la comunidad. 
+Su objetivo es brindar un servicio confiable, rápido y accesible para que los clientes participen 
+en diferentes juegos con total seguridad.
+</p>
+
+<h3>Misión</h3>
+
+<p>
+Brindar servicios de lotería seguros y accesibles, garantizando confianza y transparencia para todos los clientes.
+</p>
+
+<h3>Visión</h3>
+
+<p>
+Ser un establecimiento reconocido en la comunidad por su servicio eficiente y confiable en juegos de lotería.
+</p>
+
+</section>
+
+<section>
+
+<h2>Responsable del proyecto</h2>
+
+<div class="sobre">
+
+<img src="https://drive.google.com/thumbnail?id=1jo41_QcqXxm3RrGbl0lnm0OUnk7rWZh0&sz=w1000" alt="Foto de Kimberly Moquete Mercado">
+
+<p>
+
+Soy Kimberly Moquete Mercado, estudiante de Licenciatura en Informática en la UASD. 
+Fui la persona encargada de desarrollar esta página web como proyecto académico 
+para presentar un negocio local dedicado a la venta de números y juegos de lotería.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galería del negocio</h2>
+
+<div class="grid galeria">
+
+<img src="https://drive.google.com/thumbnail?id=1d9W1nZ-zxZZoSXRFQn99wwg7Hf_N0aCN&sz=w1000">
+
+<img src="https://drive.google.com/thumbnail?id=1cbx9ryu49bqf70K1W6vFTZZWKHG5aKfx&sz=w1000">
+
+<img src="https://drive.google.com/thumbnail?id=1LI4J7qSJHWum8gzt7bBlSaGvDzNkX-QH&sz=w1000">
+
+<img src="https://drive.google.com/thumbnail?id=1Hlqgw0RL5NCb9pduP7wTRxy9s1E1rGe2&sz=w1000">
+
+<img src="https://drive.google.com/thumbnail?id=1Tmbl2q_ePamsVdBNJaDjLzmf1C5r8QCn&sz=w1000">
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2>Servicios disponibles</h2>
+
+<div class="grid catalogo">
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1kNYJpE8YNYVHgcJDagDbQb6tP0DcaMQl&sz=w1000">
+<div class="card-body">
+<h3>Lotto Loteka</h3>
+<p>Sorteo acumulativo que se realiza los lunes y jueves a las 7:55 pm.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1hmkvsiBrwqSWMX8YjaK7jC8-1rTcq6WB&sz=w1000">
+<div class="card-body">
+<h3>MegaChance</h3>
+<p>Juego diario con cinco globos numerados del 00 al 99.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1taKpL1ain6O1bd08R3tKwj6W3eHJ1Xse&sz=w1000">
+<div class="card-body">
+<h3>La Repartidera</h3>
+<p>Mientras más apuestas a la misma combinación más puedes ganar.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1Dy2q8opEpTouID6v_WdXrr9ZgW1q50gy&sz=w1000">
+<div class="card-body">
+<h3>ChanceExpress</h3>
+<p>Sorteos computacionales cada cinco minutos.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1mVBzpFzmZUgbGftS4HdniOvkUP4cU9-F&sz=w1000">
+<div class="card-body">
+<h3>Quiniela Loteka</h3>
+<p>Juego diario con tres globos y tres premios.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1-XiwTRE_C4C24V-RttKtgT2ZDVuOiyO9&sz=w1000">
+<div class="card-body">
+<h3>Toca 3</h3>
+<p>Selecciona tres números del 0 al 9 y gana en orden o desorden.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://drive.google.com/thumbnail?id=1cywQZrfkccd-p7j4Wmsus21fj4GvQkSH&sz=w1000">
+<div class="card-body">
+<h3>Ruleta Express</h3>
+<p>Juego interactivo transmitido cada cinco minutos.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Ubicación</h2>
+
+<iframe src="https://www.google.com/maps?q=18.5648656,-69.894293&z=18&output=embed"></iframe>
+
+<p style="margin-top:10px;">
+<a href="https://www.google.com/maps/@18.5648656,-69.894293,3a,75y,140.96h,80.31t/data=!3m7!1e1!3m5!1sYTrqFXfEJ_3ooxhV3bqkmg!2e0!7i13312!8i6656" target="_blank">
+Ver ubicación exacta en Google Maps
+</a>
+</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<form>
+
+<label for="nombre">Nombre</label>
+<input id="nombre" type="text">
+
+<label for="correo">Correo</label>
+<input id="correo" type="email">
+
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje"></textarea>
+
+<button>Enviar</button>
+
+</form>
+
+<div class="redes">
+
+<h3>Redes sociales</h3>
+
+<a href="https://www.instagram.com/lotekard/">Instagram</a>
+
+<a href="https://www.facebook.com/people/Lotekard/100064866483134/">Facebook</a>
+
+<a href="https://loteka.com.do/">Web</a>
+
+<a href="https://www.youtube.com/@lotekard">YouTube</a>
+
+<a href="https://x.com/RdLoteka">X</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>Proyecto académico - Kimberly Moquete Mercado | UASD</p>
+
+</footer>
+
+<script>
+
+let contador=0
+let objetivo=120
+
+let intervalo=setInterval(()=>{
+contador++
+document.getElementById("contador").textContent=contador
+
+if(contador>=objetivo){
+clearInterval(intervalo)
+}
+
+},25)
+
+</script>
+
+</body>
+</html>
